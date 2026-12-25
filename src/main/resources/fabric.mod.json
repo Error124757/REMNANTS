@@ -1,0 +1,24 @@
+{
+ "schemaVersion": 1,
+ "id": "remnants",
+ "version": "${version}",
+ "name": "REMNANTS",
+ "description": "The world remembers.",
+ "authors": [
+  "REMNANTS"
+ ],
+ "license": "MIT",
+ "icon": "assets/remnants/icon.png",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "dev.remnants.Remnants"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.18.0",
+  "minecraft": "1.21.11",
+  "java": ">=21",
+  "fabric-api": "*"
+ }
+}

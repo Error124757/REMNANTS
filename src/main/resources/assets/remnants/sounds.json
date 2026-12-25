@@ -1,0 +1,26 @@
+{
+ "echo": {
+  "subtitle": "subtitles.remnants.echo",
+  "sounds": [
+   "remnants:echo"
+  ]
+ },
+ "evening": {
+  "subtitle": "subtitles.remnants.evening",
+  "sounds": [
+   "remnants:evening"
+  ]
+ },
+ "hearth": {
+  "subtitle": "subtitles.remnants.hearth",
+  "sounds": [
+   "remnants:hearth"
+  ]
+ },
+ "chime": {
+  "subtitle": "subtitles.remnants.chime",
+  "sounds": [
+   "remnants:chime"
+  ]
+ }
+}

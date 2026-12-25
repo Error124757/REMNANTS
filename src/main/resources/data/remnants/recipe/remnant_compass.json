@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:compass",
+  "minecraft:amethyst_shard",
+  "remnants:memory_fragment"
+ ],
+ "result": {
+  "id": "remnants:remnant_compass",
+  "count": 1
+ }
+}
